@@ -18,6 +18,3 @@ Pesquisa de opinião realizada no campus da Faculdade de Tecnologia (FT/UnB) par
 ## Contribuição no Projeto
 * Participação no planejamento amostral e aplicação dos formulários em campo.
 * Tratamento dos dados brutos e desenvolvimento de rotinas de análise estatística em R.
-
-## Declaração de Participação
-![Comprovante de Participação](docs/Certificado pesquisa eleitoral PEDRO AUGUSTO SOARES DE MIRANDA.pdf)
